@@ -1,5 +1,7 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
+import ShakeDetector from './components/ShakeDetector';
+import TiltDetector from './components/TiltDetector';
 
 export default function App() {
   return (
